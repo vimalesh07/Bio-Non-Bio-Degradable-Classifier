@@ -1,0 +1,44 @@
+﻿# Python / virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editors / OS
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Logs and temp
+*.log
+*.tmp
+*.cache
+
+# Data / uploads / models (do not commit large dataset files)
+uploads/
+dataset/
+models/
+# virtualenv and python cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# editor / os
+.vscode/
+Thumbs.db
+.DS_Store
+
+# logs / temp
+*.log
+*.tmp
+
+# large/generated artifacts (do not commit)
+archive.zip
+archive/
+outputs/
+uploads/
+models/
+dataset/
